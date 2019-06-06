@@ -6,7 +6,7 @@ The reigning goal of CoStoSys is an infrastructure that satisfies the following 
 2. Allow quick and easy lookup of individual documents.
 3. Manage the concurrent access to the corpus.
 4. Allow to create subsets of the corpus.
-5. Track the processing state of each document of a subset when doing NLP (Is a document in process? Has it been finished? Does it have errors?)
+5. Track the processing state of each document of a subset when doing NLP (Is a document in process? Has it been finished? Were there processing errors?)
 6. Apply updates to the corpus.
 7. Provide an easy-to-use command line interface to the corpus database for frequent tasks.
 8. Provide an API for programmatic access to the corpus and the functions provided by CoStoSys.
